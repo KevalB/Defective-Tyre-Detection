@@ -71,5 +71,4 @@ Pick one of the sample images in `gui_testing/` to see a prediction. To retrain,
 **Tech:** Python, TensorFlow / Keras, NumPy, scikit-learn, Matplotlib, Tkinter; trained on Google Colab (Tesla T4).
 
 ## Author
-
-**Keval Behera** — Information & Communication Technology, Marwadi University, Rajkot
+**Keval Behera**
